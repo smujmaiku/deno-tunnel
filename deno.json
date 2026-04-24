@@ -1,0 +1,10 @@
+{
+	"fmt": {
+		"useTabs": true,
+		"singleQuote": true
+	},
+	"deploy": {
+		"org": "smujdev",
+		"app": "tnl"
+	}
+}
