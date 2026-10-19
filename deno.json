@@ -1,4 +1,7 @@
 {
+	"tasks": {
+		"tunnel": "deno run --tunnel --allow-net --allow-env --unsafely-ignore-certificate-errors src/main.ts"
+	},
 	"fmt": {
 		"useTabs": true,
 		"singleQuote": true
